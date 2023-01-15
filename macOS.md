@@ -1,4 +1,4 @@
-# macOS
+# System
 Chip:	Apple M1 Pro
 
 Model Name:	MacBook Pro
